@@ -1,0 +1,57 @@
+<html>
+    <head><title>adoption</title>
+    <link rel="stylesheet" href="adopt.css">
+    <script>
+        function showMessage(event){
+            event.preventDefault();
+            const name=document.getElementById("name").value;
+            alert("congratulation" + name + "! your respone has been submitted");
+            document.getElementById("adoptionForm").submit();
+        }
+    </script>
+    </head>
+    <body>
+        <h1>ADOPTION FORM</h1>
+        <p id="first">"Every soul deserve a second chance."</p>
+        <form id="adoptionForm" action="https://Formsubmit.co/soniyatopal848@gmail.com" method="POST" onsubmit="showMessage(event)">    
+            <input type="hidden" name="_next" value="http://your-website.com/thank-you.html" />   
+            <input type="hidden" name="_subject" value="New Adoption Form Submission" />
+
+            <h3><center>
+                <label for="name">NAME:</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+            </center>
+           <center> 
+            <label for="contact">CONTACT NUMBER:</label><br>
+            <input type="tel" id="contact" name="contact" required><br><br>
+        </center>
+            <center>
+                <label for="email">EMAIL ID:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+            </center>
+            <center><h3>Orphans:</h3>
+                <select name="orphans">
+                <option value="none">none</option>
+                <option value="below 2 years">below 2 years</option>
+                <option value="2 to 5 years">2 to 5 years</option>
+                <option value="5 to 8">5 to 8</option>
+                <option value="8 to 10">8 to 10 years</option>
+                <option value="10 to 18">10 to 18</option>
+
+            </select></center><br>
+            <center><h3>Animals:</h3>
+                <select name="animals">
+                <option value="none">none</option>
+                <option value="cats">cats</option>
+                <option value="dogs">dogs</option>
+                <option value="rabbits">rabbits</option>
+                <option value="cows">cows</option>
+                <option value="other">other</option>
+
+            </select></center><br>
+            
+            <center><button type="submit">Submit</button></center>
+        
+            </form>
+            </body>
+            </html>

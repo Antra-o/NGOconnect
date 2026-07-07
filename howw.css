@@ -1,0 +1,57 @@
+h1{
+    text-align: center;
+}
+#first{
+    font-size: 25px;
+}
+#second{
+    font-size: 20px;
+}
+#third{
+    font-size: 20px;
+}
+#forth{
+    font-size: 20px;
+}
+#fifth{
+    font-size: 20px;
+}
+body{
+    background-image:url('ngo2.jpg') ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+button
+{
+    background-color: rgb(101,101,208);
+}
+button:hover
+{
+    background-color: rgb(55,0,255);
+}
+.moving-text{
+    white-space: nowrap;
+    overflow: hidden;
+    width: 100%;
+    text-align: center;
+    font-size: 24px;
+    color: #111;
+    font-weight: bold;
+    animation: movetocenter 15s ease-out forwards;
+}
+@keyframes movetocenter{
+    0%{
+        transform: translateX(-100%);
+    }
+    50%{
+        transform: translateX(0%);
+    }
+    100%{
+        transform: translateX(0%);
+    }
+}
+button:active{
+    background-color: yellow;
+}

@@ -1,0 +1,19 @@
+body{
+    background-image:url("yellow.jpg");
+    background-repeat: none;
+    background-size: cover;
+}
+h1{
+    font-size:30px ;
+}
+div{
+    width:500px;
+    height:500px;
+    color:white;
+    background-color: black;
+    
+}
+
+p{
+    font-size:30px;
+}

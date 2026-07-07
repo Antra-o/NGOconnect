@@ -1,0 +1,26 @@
+body{
+
+    border-width: 2px;
+    border-style: solid;
+    border-color: black;
+    
+    }
+    
+    
+    form{
+        font-size:25px;
+        
+    }
+    
+    button{
+       font-size:25px; 
+       background-color: beige;
+    }
+    
+    button:hover{
+        background-color: burlywood;
+    }
+    
+    button:active{
+        background-color: burlywood;
+    }
